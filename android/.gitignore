@@ -1,0 +1,12 @@
+# signing material — never commit these
+keystore.properties
+*.jks
+*.keystore
+
+# local SDK location
+local.properties
+
+# build output
+build/
+app/build/
+.gradle/

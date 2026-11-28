@@ -1,0 +1,21 @@
+# Rendered video — large, and attached to the release instead
+*.mp4
+*.webm
+
+# Other ports, not part of this project
+orbit-clock.html
+orbit-clock-widget.js
+
+# Clock variants from a separate exploration
+sunflower-clock.html
+sunflower-clock-petals-v1.html
+sunflower.html
+rose-clock.html
+
+# Local editor / dev-server config
+.claude/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store

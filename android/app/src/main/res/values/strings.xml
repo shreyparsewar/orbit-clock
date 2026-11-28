@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orbit Clock</string>
+    <string name="widget_description">A ring of seconds, tethered to the time.</string>
+    <string name="set_wallpaper">Set as live wallpaper</string>
+    <string name="high_fps">60fps (uncheck for 30fps, easier on the battery)</string>
+    <string name="blurb">The widget is a still frame — Android renders widgets as bitmaps. The live wallpaper is the animated one, and it responds to touch.</string>
+</resources>
